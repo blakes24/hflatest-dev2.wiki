@@ -1,5 +1,3 @@
-# Development and Production Environments
-
 Each environment will host a different version of the website. We use GitHub pages as our host, which means that it is impossible for us to host multiple sites off of one repository so we will have a dev repo and a production repo.
 
 ## Repositories
@@ -18,17 +16,20 @@ Each environment will host a different version of the website. We use GitHub pag
 ### Updating UAT
 - A github action can be manually triggered to merge all changes from the main branch into UAT
 - The changes can be viewed on the site and if they are approved, can then be sent to production
+- [GitHub Action: Merge Branch](https://github.com/marketplace/actions/merge-branch)
 
 ### Updating Production
 - Once changes to the UAT site have been approved, a github action can be manually triggered to move the changes to the production repo
 - This action is triggered from the dev repo
+- [GitHub Action: Git Sync](https://github.com/marketplace/actions/git-sync-action)
 
 ### How to manually trigger the actions
 
-<img width="850" alt="gh-action" src="https://user-images.githubusercontent.com/62186905/136641170-cc1c0abf-1311-492f-a90e-45cfd4ee77fe.png">
-
-- Go to the action tab in the dev repo then under workflows, click on the action you want to run
-- Select the run workflow dropdown
-- Keep the branch set to main, then click run workflow
+- Go to the Actions tab in the dev repo
+- Under workflows, click on the action you want to run
+- Select the `Run workflow` dropdown
+- Keep the branch set to main, then click `Run workflow`
 - The changes will take a few minutes to take effect
+
+<img width="850" alt="gh-action" src="https://user-images.githubusercontent.com/62186905/136641170-cc1c0abf-1311-492f-a90e-45cfd4ee77fe.png">
 
